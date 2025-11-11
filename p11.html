@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p::first-line{
+            color: red;
+        }
+        p::first-letter{
+            color: rgb(107, 8, 254);
+            font-size: 50px;
+        }
+        p::before{
+            content:"the";
+            color: gold;
+        }
+        input::placeholder{
+            color: green;
+        }
+        ::selection{
+            color: yellow;
+        }
+        :root{
+            --primary-color:#3498db;
+            --secondary-color:#e74c3c;
+        }
+        p{
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore perspiciatis totam placeat dicta. A consectetur eligendi dolorum corporis earum neque maxime, alias repudiandae eveniet harum unde iusto explicabo repellendus voluptatem est, sunt placeat ipsam ratione, eos esse nulla tempora quia. Beatae aliquid blanditiis id natus! Deserunt numquam facere architecto! Velit.</p>
+<input type="text" name="" id="" placeholder="Enter your name ">
+<h1>Hello world</h1>
+</body>
+</html>

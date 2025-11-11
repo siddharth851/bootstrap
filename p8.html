@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Output</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+    <style>
+
+        input:required + span{
+            display: inline;
+            color: red;
+        } 
+        input:optional + span{
+            display: none;
+        }
+        input:required{
+            border: 1px solid red;
+        }
+        input:optional{
+            border: 1px solid black;
+        }
+
+    </style>
+</head>
+<body class="container-fluid">
+    <form>
+        <dl>
+            <dt>
+                Username
+            </dt>
+            <dd>
+                <input type="text" required><span>*</span>
+            </dd>
+            <dt>
+                UserPwd
+            </dt>
+            <dd>
+                <input type="password" required ><span>*</span>
+            </dd>
+            <dt>
+                Age
+            </dt>
+            <dd>
+                <input type="number"><span>*</span>
+            </dd>
+        </dl>
+    </form>
+</body>
+</html>
